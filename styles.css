@@ -882,6 +882,9 @@ body:has(.details-lightbox[open]) {
   max-width: 425px;
   line-height: 40px;
 }
+.contact-icon {
+  height: 1em;
+}
 .contactinfo ul {
   list-style: none;
 }
