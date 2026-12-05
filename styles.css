@@ -861,13 +861,14 @@ body:has(.details-lightbox[open]) {
   font-size: 20px;
   align-items: center;
   padding: 0;
-  justify-content: space-between;
+  justify-content: center;
 }
 
 .resumes {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
+  justify-self: center;
   max-width: 830px;
 }
 .aboutme {
